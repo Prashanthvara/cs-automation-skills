@@ -32,7 +32,7 @@ Compress time-to-value on the first workflow. Prove the architecture. Let trust 
 
 ## Author
 
-Prashanth Varanasi. Enterprise implementation and customer success across procurement platforms. Seven years of enterprise B2B integration work spanning EDI, cXML, API, SFTP, and CSV protocols.
+Prashanth Jayavaradhan. Enterprise implementation and customer success across procurement platforms. Seven years of enterprise B2B integration work spanning EDI, cXML, API, SFTP, and CSV protocols.
 
 - LinkedIn: [linkedin.com/in/pjaya](https://linkedin.com/in/pjaya)
 - Biograph, a citation-grounded medical research agent: [biograph.pjayav.workers.dev](https://biograph.pjayav.workers.dev)
