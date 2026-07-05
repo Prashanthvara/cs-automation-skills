@@ -24,10 +24,10 @@ Each skill is a standard Claude Code skill: a folder with a `SKILL.md`. Copy the
 ```bash
 git clone https://github.com/Prashanthvara/cs-automation-skills.git
 mkdir -p ~/.claude/skills
-cp -R cs-automation-skills/qbr-generator ~/.claude/skills/
+cp -R cs-automation-skills/account-health-scorer ~/.claude/skills/
 ```
 
-Then start `claude` and describe the task (for example, "prep the QBR for this account"). The skill triggers on its description.
+Then start `claude` and describe the task (for example, "score this portfolio export for renewal risk"). The skill triggers on its description.
 
 ## Design principle
 

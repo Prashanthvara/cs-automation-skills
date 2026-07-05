@@ -26,7 +26,7 @@ Each signal maps linearly between its full-points and zero-points bounds.
 
 ## Queues
 
-- **Act This Week**: risk >= 55, capped at 8 accounts, ranked by risk.
+- **Act This Week**: risk >= 55, ranked by risk. The This Week action list draws the top 8 from this queue.
 - **Expansion Candidates**: risk < 30, utilization >= 85%, spend velocity > +10%.
 - **Monitor**: risk 35-54.
 - **Stable**: everything else.
