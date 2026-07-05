@@ -19,12 +19,15 @@ Every skill uses synthetic or sanitized data. No employer-proprietary data, acco
 
 ## Installation
 
-Each skill is a standard Claude Code skill. Copy the skill folder into your skills directory or install the packaged `.skill` file.
+Each skill is a standard Claude Code skill: a folder with a `SKILL.md`. Copy the folder into your user skills directory (or a project's `.claude/skills/` directory) and Claude Code picks it up automatically.
 
+```bash
+git clone https://github.com/Prashanthvara/cs-automation-skills.git
+mkdir -p ~/.claude/skills
+cp -R cs-automation-skills/qbr-generator ~/.claude/skills/
 ```
-claude
-> /skills install ./qbr-generator
-```
+
+Then start `claude` and describe the task (for example, "prep the QBR for this account"). The skill triggers on its description.
 
 ## Design principle
 
