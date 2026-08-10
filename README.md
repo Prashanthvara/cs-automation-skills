@@ -24,7 +24,13 @@ Each skill is a standard Claude Code skill: a folder with a `SKILL.md`. Copy the
 ```bash
 git clone https://github.com/Prashanthvara/cs-automation-skills.git
 mkdir -p ~/.claude/skills
+
+# one skill
 cp -R cs-automation-skills/account-health-scorer ~/.claude/skills/
+
+# or all eight
+cd cs-automation-skills
+for s in */; do [ -f "$s/SKILL.md" ] && cp -R "$s" ~/.claude/skills/; done
 ```
 
 Then start `claude` and describe the task (for example, "score this portfolio export for renewal risk"). The skill triggers on its description.
@@ -38,5 +44,5 @@ Compress time-to-value on the first workflow. Prove the architecture. Let trust 
 Prashanth Jayavaradhan. Enterprise implementation and customer success across procurement platforms. Seven years of enterprise B2B integration work spanning EDI, cXML, API, SFTP, and CSV protocols.
 
 - LinkedIn: [linkedin.com/in/pjaya](https://linkedin.com/in/pjaya)
-- Biograph, a citation-grounded medical research agent: [biograph.pjayav.workers.dev](https://biograph.pjayav.workers.dev)
-- Semantic video search on TwelveLabs: [twelvelabs.pjayav.workers.dev](https://twelvelabs.pjayav.workers.dev)
+- BioGraph, a biomarker reasoning agent on the Cloudflare Agents SDK: [biograph.pjayav.workers.dev](https://biograph.pjayav.workers.dev)
+- Natural language video search on TwelveLabs: [twelvelabs.pjayav.workers.dev](https://twelvelabs.pjayav.workers.dev)
